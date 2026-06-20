@@ -603,3 +603,109 @@ body.wiki-pdf-modal-open {
   text-decoration: underline;
 }
 
+/* ==========================================================================
+   Joyzone SOP Portal Navigation Styling (CSS Grid Cards)
+   ========================================================================== */
+
+/* 1. Set the first-level ul as a CSS Grid */
+.wiki-nav-portal ~ ul {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important;
+    gap: 24px !important;
+    padding: 0 !important;
+    list-style: none !important;
+    margin-top: 24px !important;
+    margin-bottom: 40px !important;
+}
+
+/* 2. Turn first-level li into premium white cards */
+.wiki-nav-portal ~ ul > li {
+    background-color: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+    box-shadow: 0 4px 20px rgba(15, 33, 61, 0.03) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    position: relative !important;
+    list-style: none !important;
+    overflow: hidden !important;
+}
+
+/* 3. Gold accent stripe on top of each card */
+.wiki-nav-portal ~ ul > li::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 4px !important;
+    background: linear-gradient(90deg, #E2B773, #F5E3B5) !important;
+}
+
+/* 4. Hover card float animation */
+.wiki-nav-portal ~ ul > li:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 12px 30px rgba(15, 33, 61, 0.08) !important;
+    border-color: #E2B773 !important;
+}
+
+/* 5. Style the card titles (h3 inside first-level li) */
+.wiki-nav-portal ~ ul > li > h3 {
+    margin: 8px 0 16px 0 !important;
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    color: #0F213D !important;
+    border: none !important;
+    padding: 0 !important;
+    line-height: 1.4 !important;
+    font-family: 'Outfit', 'Inter', sans-serif !important;
+}
+
+/* 6. Nested ul for links inside cards */
+.wiki-nav-portal ~ ul > li > ul {
+    padding: 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+}
+
+/* 7. Nested li items */
+.wiki-nav-portal ~ ul > li > ul > li {
+    padding: 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
+}
+
+/* 8. Link items formatting */
+.wiki-nav-portal ~ ul > li > ul > li > a {
+    color: #475569 !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+    font-size: 0.95rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    transition: all 0.2s ease !important;
+}
+
+/* 9. Soft arrow icon prefix for links */
+.wiki-nav-portal ~ ul > li > ul > li > a::before {
+    content: "→" !important;
+    margin-right: 8px !important;
+    color: #94A3B8 !important;
+    font-weight: bold !important;
+    display: inline-block !important;
+    transition: transform 0.2s ease, color 0.2s ease !important;
+}
+
+/* 10. Link hover effect - turn gold and move arrow slightly */
+.wiki-nav-portal ~ ul > li > ul > li > a:hover {
+    color: #E2B773 !important;
+}
+
+.wiki-nav-portal ~ ul > li > ul > li > a:hover::before {
+    color: #E2B773 !important;
+    transform: translateX(4px) !important;
+}
+

@@ -4,7 +4,9 @@ const routes = [
 	{
 		path: '/',
 		name: 'Home',
-		redirect: '/spaces',
+		beforeEnter(to, from, next) {
+			window.location.href = '/docs';
+		},
 	},
 	{
 		path: '/spaces',
